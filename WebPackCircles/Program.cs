@@ -6,7 +6,7 @@ WebApplicationBuilder builder = WebApplication.CreateBuilder(args);
 builder.Services.AddCors(options =>
 {
     options.AddPolicy("AllowFrontend",
-        policy => policy.WithOrigins("https://apavlovf.github.io")
+        policy => policy.WithOrigins("https://victorious-river-0352a641e.4.azurestaticapps.net")
             .AllowAnyMethod()
             .AllowAnyHeader());
 });
