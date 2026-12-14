@@ -49,7 +49,7 @@ export default function App() {
     setLoading(true);
     try {
       // Send the request using the native Fetch API
-      const API_BASE_URL = "https://webpackcircles.onrender.com";
+        const API_BASE_URL = "https://webpackcircles-fsaqc6fqfcd5enc0.westus3-01.azurewebsites.net";
 	  const response = await fetch(`${API_BASE_URL}/api/circlepositions`, {
         method: 'POST', // Matches your [HttpPost] attribute
         headers: {
